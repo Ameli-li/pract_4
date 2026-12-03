@@ -1,0 +1,8 @@
+my_string = input( 'напиши что угодно:' )
+print("Количество символов:", len(my_string))
+print('верхний:',my_string.upper())
+print('нижний:',my_string.lower())
+my_string = my_string.replace(" ", "")
+print("Без пробелов:", my_string)
+print(my_string[0])
+print(my_string[-1])
